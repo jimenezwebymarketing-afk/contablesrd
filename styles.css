@@ -102,17 +102,10 @@ a {
 }
 
 .logo-mark {
-    background: conic-gradient(from 160deg, #0ea5e9, #1d4ed8, #6366f1, #0ea5e9);
-    color: #E5E7EB;
-    font-weight: 700;
-    border-radius: 999px;
-    width: 2.3rem;
-    height: 2.3rem;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 0.95rem;
-    box-shadow: 0 14px 26px rgba(15, 23, 42, 0.25);
+    display: block;
+    width: auto;
+    height: 2.8rem;
+    flex-shrink: 0;
 }
 
 .logo-text {
@@ -121,9 +114,10 @@ a {
 }
 
 .logo-title {
-    font-weight: 600;
-    font-size: 1rem;
-    color: var(--text);
+    align-self: flex-start;
+    width: auto;
+    height: 0.95rem;
+    margin-block: 0.3rem 0.25rem;
 }
 
 .logo-subtitle {
@@ -282,9 +276,9 @@ a {
 }
 
 .hero-meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1.6rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, max-content));
+    gap: 1rem 2.4rem;
     font-size: 0.85rem;
     margin-top: 0.4rem;
 }
@@ -2108,5 +2102,223 @@ a {
     
     .related-posts-grid .related-post-card:nth-child(3) {
         display: flex;
+    }
+}
+
+/* ==========================================
+   CONTADORA PRINCIPAL
+   ========================================== */
+
+#contadora {
+    scroll-margin-top: 3.5rem;
+}
+
+#nosotros p + p {
+    margin-top: 0.8rem;
+}
+
+.text-link {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+/* Foto pequeña + nombre (portada y página de contacto) */
+.accountant-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 1.6rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    text-align: left;
+    color: var(--muted);
+}
+
+.accountant-chip img {
+    width: 3.25rem;
+    height: 3.25rem;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--white);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+}
+
+.accountant-chip strong {
+    display: block;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.accountant-chip:hover strong {
+    color: var(--primary);
+}
+
+/* Perfil */
+.accountant-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.4fr);
+    gap: 3rem;
+    align-items: center;
+}
+
+.accountant-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.18);
+}
+
+.accountant-content h2 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    margin-bottom: 0.3rem;
+}
+
+.accountant-content p {
+    max-width: 40rem;
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
+    color: #4B5563;
+}
+
+.accountant-content .accountant-role {
+    margin-bottom: 1rem;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+.accountant-credentials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem 2.4rem;
+    margin-block: 1.3rem 1.5rem;
+}
+
+.accountant-credentials dt {
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.accountant-credentials dd {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.accountant-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+}
+
+.accountant-content .accountant-hours {
+    margin: 0.9rem 0 0;
+    font-size: 0.86rem;
+}
+
+/* Verde más oscuro para que el texto blanco se lea bien */
+.accountant-actions .btn-whatsapp {
+    background: #15803D;
+}
+
+.accountant-actions .btn-whatsapp:hover {
+    box-shadow: 0 8px 25px rgba(21, 128, 61, 0.35);
+}
+
+/* Áreas de experiencia */
+.accountant-experience {
+    margin-top: 3rem;
+}
+
+.accountant-experience h3 {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.accountant-areas {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.8rem;
+}
+
+.accountant-areas > div {
+    padding-top: 0.9rem;
+    border-top: 2px solid #BFDBFE;
+}
+
+.accountant-areas h4 {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.accountant-areas ul {
+    list-style: none;
+    font-size: 0.86rem;
+    color: #4B5563;
+}
+
+.accountant-areas li {
+    position: relative;
+    margin-bottom: 0.35rem;
+    padding-left: 1rem;
+}
+
+.accountant-areas .nowrap {
+    white-space: nowrap;
+}
+
+.accountant-areas li::before {
+    content: "•";
+    position: absolute;
+    left: 0.1rem;
+    color: var(--primary);
+}
+
+.accountant-systems {
+    margin-top: 1.4rem;
+    font-size: 0.9rem;
+    color: #4B5563;
+}
+
+@media (max-width: 900px) {
+    .accountant-grid {
+        grid-template-columns: 240px minmax(0, 1fr);
+        gap: 2rem;
+        align-items: start;
+    }
+
+    .accountant-areas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .accountant-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.8rem;
+    }
+
+    .accountant-credentials {
+        flex-direction: column;
+    }
+
+    .accountant-credentials > div {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
+    .accountant-actions .btn {
+        width: 100%;
+    }
+
+    .accountant-areas {
+        grid-template-columns: minmax(0, 1fr);
     }
 }

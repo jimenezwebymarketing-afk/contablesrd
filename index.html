@@ -7,7 +7,7 @@
     <meta name="description" content="Contables RD ofrece servicios de contabilidad, manejo de TSS, SISALRIL, recursos humanos, igualas contables y facturación electrónica en República Dominicana.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://contablesrd.com/">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261222">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
@@ -32,7 +32,8 @@
         "name": "Contables RD",
         "description": "Firma de contabilidad especializada en servicios para empresas dominicanas: TSS, SISALRIL, facturación electrónica, igualas contables y más.",
         "url": "https://contablesrd.com",
-        "telephone": "+1-829-217-0072",
+        "logo": "https://contablesrd.com/logo.png",
+        "telephone": "+1-829-752-8214",
         "email": "info@contablesrd.com",
         "address": {
             "@type": "PostalAddress",
@@ -56,7 +57,42 @@
             "@type": "Country",
             "name": "República Dominicana"
         },
-        "serviceType": ["Contabilidad", "TSS", "SISALRIL", "Facturación Electrónica", "Igualas Contables", "Recursos Humanos"]
+        "serviceType": ["Contabilidad", "TSS", "SISALRIL", "Facturación Electrónica", "Igualas Contables", "Recursos Humanos"],
+        "employee": {
+            "@type": "Person",
+            "@id": "https://contablesrd.com/#ana-rebeca-mesa",
+            "name": "Ana Rebeca Mesa",
+            "honorificPrefix": "Licda.",
+            "jobTitle": "Contadora Pública Autorizada (CPA)",
+            "url": "https://contablesrd.com/#contadora",
+            "image": "https://contablesrd.com/images/ana-rebeca-mesa.jpg",
+            "telephone": "+1-829-752-8214",
+            "alumniOf": {
+                "@type": "CollegeOrUniversity",
+                "name": "Universidad Autónoma de Santo Domingo (UASD), Recinto Puerto Plata"
+            },
+            "memberOf": {
+                "@type": "Organization",
+                "name": "Instituto de Contadores Públicos Autorizados de la República Dominicana (ICPARD)"
+            },
+            "hasCredential": [
+                {
+                    "@type": "EducationalOccupationalCredential",
+                    "name": "Licenciada en Contabilidad, Magna Cum Laude"
+                },
+                {
+                    "@type": "EducationalOccupationalCredential",
+                    "name": "Exequátur de Contadora Pública Autorizada",
+                    "identifier": "6-22"
+                },
+                {
+                    "@type": "EducationalOccupationalCredential",
+                    "name": "Matrícula ICPARD",
+                    "identifier": "19196"
+                }
+            ],
+            "knowsAbout": ["Contabilidad", "Impuestos DGII", "Nómina", "TSS", "Estados financieros", "Facturación electrónica"]
+        }
     }
     </script>
     
@@ -76,7 +112,8 @@
     </script>
     
     <link rel="stylesheet" href="fonts/fonts.css">
-    <link rel="stylesheet" href="styles.css">
+    <!-- El ?v= evita que el navegador use el CSS antiguo (se guarda en caché 1 año). Cambiarlo al editar styles.css -->
+    <link rel="stylesheet" href="styles.css?v=20261222">
 </head>
 <body>
     <header>
@@ -86,7 +123,7 @@
                     <span>Contables RD · Especialistas en contabilidad dominicana</span>
                 </div>
                 <div class="top-bar-right">
-                    <a href="tel:+18292170072">Tel: +1 (829) 217-0072</a>
+                    <a href="tel:+18297528214">Tel: +1 (829) 752-8214</a>
                     <span class="dot">·</span>
                     <a href="mailto:info@contablesrd.com">info@contablesrd.com</a>
                 </div>
@@ -97,9 +134,9 @@
     <div class="nav-wrapper">
         <div class="container nav">
             <div class="logo">
-                <span class="logo-mark">CRD</span>
+                <img src="images/logo-icono.svg" alt="" class="logo-mark" width="38" height="45">
                 <div class="logo-text">
-                    <span class="logo-title">Contables RD</span>
+                    <img src="images/logo-nombre.svg" alt="Contables RD" class="logo-title" width="165" height="15">
                     <span class="logo-subtitle">Contabilidad &amp; Consultoría</span>
                 </div>
             </div>
@@ -135,8 +172,15 @@
                     </p>
                     <div class="hero-actions">
                         <a href="#contacto" class="btn btn-primary">Solicitar una asesoría</a>
-                        <a href="https://wa.me/18292170072?text=Hola%2C%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios%20contables" target="_blank" rel="noopener" class="btn btn-outline">Hablar por WhatsApp</a>
+                        <a href="https://wa.me/18297528214?text=Hola%2C%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios%20contables" target="_blank" rel="noopener" class="btn btn-outline">Hablar por WhatsApp</a>
                     </div>
+                    <a href="#contadora" class="accountant-chip">
+                        <img src="images/ana-rebeca-mesa-avatar.webp" alt="" width="52" height="52">
+                        <span>
+                            <strong>Te atiende la Licda. Ana Rebeca Mesa</strong>
+                            Contadora Pública Autorizada (CPA)
+                        </span>
+                    </a>
                     <div class="hero-meta">
                         <div class="meta-item">
                             <span class="meta-number">+10</span>
@@ -148,7 +192,11 @@
                         </div>
                         <div class="meta-item">
                             <span class="meta-number">24/7</span>
-                            <span class="meta-label">Canal de contacto online</span>
+                            <span class="meta-label">Formulario de contacto online</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-number">8 am a 6 pm</span>
+                            <span class="meta-label">Atención por WhatsApp</span>
                         </div>
                     </div>
                 </div>
@@ -171,6 +219,102 @@
                         <a href="#facturacion" class="hero-card-link">Ver detalles de facturación electrónica →</a>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <!-- Contadora principal -->
+        <section id="contadora" class="section section-alt">
+            <div class="container accountant-grid">
+                <div class="accountant-photo">
+                    <img src="images/ana-rebeca-mesa.webp" width="800" height="960" loading="lazy"
+                         alt="Licda. Ana Rebeca Mesa, contadora pública autorizada de Contables RD">
+                </div>
+                <div class="accountant-content">
+                    <h2>Licda. Ana Rebeca Mesa</h2>
+                    <p class="accountant-role">Contadora Pública Autorizada (CPA), al frente de Contables RD</p>
+                    <p>
+                        Rebeca tiene más de 10 años de experiencia en contabilidad, impuestos y nómina. Es licenciada
+                        en Contabilidad por la Universidad Autónoma de Santo Domingo (UASD), Recinto Puerto Plata, y
+                        miembro del Instituto de Contadores Públicos Autorizados de la República Dominicana (ICPARD).
+                    </p>
+                    <p>
+                        Conoce el proceso contable completo: registros diarios, conciliaciones bancarias, declaraciones
+                        ante la DGII, nómina y estados financieros. Trabaja con precisión, cumple las normativas
+                        vigentes y trata tu información con confidencialidad.
+                    </p>
+                    <dl class="accountant-credentials">
+                        <div>
+                            <dt>Exequátur</dt>
+                            <dd>No. 6-22</dd>
+                        </div>
+                        <div>
+                            <dt>Matrícula ICPARD</dt>
+                            <dd>No. 19196</dd>
+                        </div>
+                        <div>
+                            <dt>Graduada UASD, 2021</dt>
+                            <dd>Magna Cum Laude</dd>
+                        </div>
+                    </dl>
+                    <div class="accountant-actions">
+                        <a href="https://wa.me/18297528214?text=Hola%20Rebeca%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20sus%20servicios%20contables" target="_blank" rel="noopener" class="btn btn-whatsapp">Escribir a Rebeca por WhatsApp</a>
+                        <a href="tel:+18297528214" class="btn btn-outline">+1 (829) 752-8214</a>
+                    </div>
+                    <p class="accountant-hours">
+                        Atiende por WhatsApp de 8 am a 6 pm. Fuera de ese horario, escríbele a
+                        <a href="mailto:rebecamesard@gmail.com" class="text-link">rebecamesard@gmail.com</a> o llena el
+                        <a href="contacto.html" class="text-link">formulario</a>, abierto las 24 horas.
+                    </p>
+                </div>
+            </div>
+
+            <div class="container accountant-experience">
+                <h3>Áreas de experiencia</h3>
+                <div class="accountant-areas">
+                    <div>
+                        <h4>Impuestos y DGII</h4>
+                        <ul>
+                            <li>Formularios 606, 607 y 608</li>
+                            <li>Declaraciones <span class="nowrap">IT-1, IR-1, IR-2 e IR-3</span></li>
+                            <li>Inscripción y actualización del RNC</li>
+                            <li>Comprobantes fiscales y estatus fiscal</li>
+                            <li>Facturador Gratuito y Emisor Electrónico</li>
+                            <li>Trámites de inmuebles y vehículos</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Nómina y TSS</h4>
+                        <ul>
+                            <li>Entrada y salida de empleados</li>
+                            <li>Cambios de salario y consulta de NSS</li>
+                            <li>Pagos de TSS e INFOTEP</li>
+                            <li>Prestaciones laborales</li>
+                            <li>Salario de Navidad</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Contabilidad y finanzas</h4>
+                        <ul>
+                            <li>Registros contables diarios</li>
+                            <li>Conciliaciones bancarias</li>
+                            <li>Estados e informes financieros</li>
+                            <li>Cuentas por cobrar y por pagar</li>
+                            <li>Caja, inventarios y facturación</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Gestión administrativa</h4>
+                        <ul>
+                            <li>Organización de expedientes</li>
+                            <li>Archivo de documentos financieros</li>
+                            <li>Documentación fiscal y laboral</li>
+                            <li>Apoyo en auditorías y revisiones contables</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="accountant-systems">
+                    <strong>Sistemas que maneja:</strong> SAP, LOGON, QuickBooks, plataformas de la DGII y sistema de la TSS.
+                </p>
             </div>
         </section>
 
@@ -357,6 +501,10 @@
                         En <strong>Contables RD</strong> combinamos experiencia contable, manejo de nómina y
                         conocimiento de las normativas dominicanas para acompañar a PYMES, emprendedores y empresas
                         consolidadas en cada etapa de su crecimiento.
+                    </p>
+                    <p>
+                        Al frente de la firma está la <a href="#contadora" class="text-link">Licda. Ana Rebeca Mesa</a>,
+                        contadora pública autorizada con más de 10 años de experiencia.
                     </p>
                     <p>
                         Nuestro enfoque es práctico y cercano: hablamos tu mismo idioma de negocio y te entregamos
@@ -557,12 +705,14 @@
                         <p>Completa el formulario y uno de nuestros especialistas se pondrá en contacto contigo.</p>
                     </div>
                     <div class="contact-details">
-                        <p><strong>Correo:</strong> <a href="mailto:info@contablesrd.com">info@contablesrd.com</a></p>
-                        <p><strong>Teléfono / WhatsApp:</strong> <a href="tel:+18292170072">+1 (829) 217-0072</a></p>
+                        <p><strong>Tu contadora:</strong> Licda. Ana Rebeca Mesa, CPA</p>
+                        <p><strong>Correo de Rebeca:</strong> <a href="mailto:rebecamesard@gmail.com">rebecamesard@gmail.com</a></p>
+                        <p><strong>Correo general:</strong> <a href="mailto:info@contablesrd.com">info@contablesrd.com</a></p>
+                        <p><strong>Teléfono / WhatsApp:</strong> <a href="tel:+18297528214">+1 (829) 752-8214</a>, de 8 am a 6 pm</p>
                         <p><strong>Ubicación:</strong> República Dominicana (servicios para todo el territorio nacional).</p>
                     </div>
                     <p class="contact-note">
-                        Completa nuestro formulario de contacto y recibimos tu solicitud al instante.
+                        Puedes llenar el formulario de contacto a cualquier hora, las 24 horas.
                         Nos pondremos en contacto contigo lo antes posible.
                     </p>
                 </div>
@@ -585,9 +735,9 @@
     <footer class="footer">
         <div class="container footer-inner">
             <div class="footer-brand">
-                <span class="logo-mark">CRD</span>
+                <img src="images/logo-icono.svg" alt="" class="logo-mark" width="38" height="45">
                 <div class="logo-text">
-                    <span class="logo-title">Contables RD</span>
+                    <img src="images/logo-nombre.svg" alt="Contables RD" class="logo-title" width="165" height="15">
                     <span class="logo-subtitle">Contabilidad &amp; Consultoría</span>
                 </div>
             </div>
@@ -603,7 +753,7 @@
     </footer>
 
     <!-- Burbuja de WhatsApp -->
-    <a href="https://wa.me/18292170072?text=Hola%2C%20%C2%BFc%C3%B3mo%20pueden%20ayudarme%20con%20la%20contabilidad%20de%20mi%20empresa%3F"
+    <a href="https://wa.me/18297528214?text=Hola%2C%20%C2%BFc%C3%B3mo%20pueden%20ayudarme%20con%20la%20contabilidad%20de%20mi%20empresa%3F"
        class="whatsapp-bubble" target="_blank" rel="noopener" aria-label="Chatear por WhatsApp">
         <span class="wa-icon"></span>
         <span class="wa-badge"></span>
@@ -613,7 +763,7 @@
     <div class="whatsapp-notification" id="whatsapp-notification">
         <div class="whatsapp-notification-inner">
             <span class="wn-title">Contables RD</span>
-            <p>¿Cómo podemos ayudarte?</p>
+            <p>¿Cómo podemos ayudarte? Respondemos de 8 am a 6 pm.</p>
         </div>
     </div>
 
