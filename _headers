@@ -7,9 +7,11 @@
   X-XSS-Protection: 1; mode=block
   Referrer-Policy: strict-origin-when-cross-origin
 
-# Stylesheet - cache for 5 minutes, so a stale copy fixes itself quickly
+# Stylesheet - cache for 5 minutes, so a stale copy fixes itself quickly.
+# Cloudflare must not store it: for files it stores, it raises the time to 4 hours.
 /styles.css
   Cache-Control: public, max-age=300, must-revalidate
+  Cloudflare-CDN-Cache-Control: no-store
 
 # Cache static assets for 1 year
 /*.js
