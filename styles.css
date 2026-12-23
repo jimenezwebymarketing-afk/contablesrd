@@ -1764,6 +1764,56 @@ a {
     }
 }
 
+/* Tablas de los artículos en el móvil: con la letra más pequeña caben casi todas.
+   El relleno de las celdas está escrito en el HTML; por eso hace falta !important. */
+@media (max-width: 640px) {
+    .blog-article-content table {
+        font-size: clamp(0.75rem, 3.8vw, 0.95rem);
+        line-height: 1.5;
+    }
+
+    /* Filas de 4 celdas o más: el margen entre columnas se encoge con la pantalla */
+    .blog-article-content tr > :first-child:nth-last-child(n+4) {
+        padding-right: clamp(0.15rem, 4vw - 0.65rem, 0.75rem) !important;
+    }
+
+    .blog-article-content tr > :first-child:nth-last-child(n+4) ~ * {
+        padding-inline: clamp(0.15rem, 4vw - 0.65rem, 0.75rem) !important;
+    }
+
+    .blog-article-content tr > :nth-child(n+4):last-child {
+        padding-right: 0.5rem !important;
+    }
+
+    /* Tablas que no caben ni así: el nombre de cada fila va arriba y sus datos, debajo.
+       --cols, en el HTML, es el número de columnas de datos. */
+    .blog-article-content .blog-table-stack {
+        display: grid;
+        grid-template-columns: repeat(var(--cols), auto);
+        font-size: clamp(0.7rem, 3.5vw, 0.95rem);
+    }
+
+    .blog-table-stack tbody,
+    .blog-table-stack tr {
+        display: contents;
+    }
+
+    .blog-table-stack th,
+    .blog-table-stack td {
+        background: inherit;
+        padding-top: 0.4rem !important;
+        padding-inline: 0.5rem 0.15rem !important;
+    }
+
+    .blog-table-stack tr > :first-child {
+        grid-column: 1 / -1;
+        padding-block: 0.75rem 0 !important;
+        border-bottom: 0 !important;
+        font-size: 1.1em;
+        font-weight: 700;
+    }
+}
+
 /* Responsive */
 
 /* El logo y los 8 enlaces no caben en una fila por debajo de 960px (con margen, 980px) */
